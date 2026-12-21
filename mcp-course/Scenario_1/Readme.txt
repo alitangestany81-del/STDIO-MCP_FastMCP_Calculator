@@ -1,3 +1,4 @@
+
 mkdir mcp-course
 cd mcp-course
 python -m venv .venv
